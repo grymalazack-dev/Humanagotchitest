@@ -1,0 +1,6 @@
+{
+  "name": "Humanagotchi",
+  "description": "A Sims-inspired virtual human life-maintenance simulator. Manage random people's vitals, unique vices, and chaotic life dilemmas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
